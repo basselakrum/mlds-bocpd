@@ -1,0 +1,10 @@
+profile,detector,pinned
+overdispersed,Gaussian,0.18104956268221575
+overdispersed,Poisson,0.794946550048591
+overdispersed,NB,0.0
+overdispersed,SeasonalPoisson,0.7825072886297374
+overdispersed,SeasonalNB,0.00038872691933916425
+overdispersed,SeasonalNBraw,0.0
+overdispersed,Decomp,0.0
+overdispersed,SeasonalDecomp,0.0
+overdispersed,FullDecomp,0.0

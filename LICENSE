@@ -1,0 +1,42 @@
+Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Bassel Akrum
+
+This work — the source code, result files and figures in this repository — is
+licensed under the Creative Commons Attribution 4.0 International License.
+
+You are free to:
+
+  Share — copy and redistribute the material in any medium or format
+  Adapt — remix, transform, and build upon the material for any purpose,
+          even commercially
+
+Under the following terms:
+
+  Attribution — You must give appropriate credit, provide a link to the
+  license, and indicate if changes were made. You may do so in any reasonable
+  manner, but not in any way that suggests the licensor endorses you or your
+  use.
+
+  No additional restrictions — You may not apply legal terms or technological
+  measures that legally restrict others from doing anything the license
+  permits.
+
+The full licence text is available at:
+
+  https://creativecommons.org/licenses/by/4.0/legalcode
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
+
+---
+
+Third-party data referenced but NOT redistributed here:
+
+  * The M5 Forecasting - Accuracy dataset (Walmart daily unit sales) is
+    distributed by Kaggle under its own competition terms and is not included
+    in this repository. See the README for how to obtain it. The file
+    m5_selected.npz contains only the 120 series used in this study, derived
+    from that dataset, and is provided to make the analysis reproducible.
+  * The UCI Online Retail dataset and the car-parts series of Hyndman et al.
+    (2008) were used only to calibrate synthetic regimes; neither is
+    redistributed here.

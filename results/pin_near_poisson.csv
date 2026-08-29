@@ -1,0 +1,10 @@
+profile,detector,pinned
+near_poisson,Gaussian,0.0035957240038872688
+near_poisson,Poisson,0.01758989310009718
+near_poisson,NB,0.0
+near_poisson,SeasonalPoisson,0.0005830903790087463
+near_poisson,SeasonalNB,0.0
+near_poisson,SeasonalNBraw,0.0
+near_poisson,Decomp,0.0
+near_poisson,SeasonalDecomp,0.0
+near_poisson,FullDecomp,0.0

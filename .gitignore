@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.DS_Store
+
+# Raw M5 data is not redistributed (see README). Place it here if you download it.
+m5_data/

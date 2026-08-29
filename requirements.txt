@@ -1,0 +1,6 @@
+# Verified working with Python 3.10.
+# Only four dependencies; no GPU, no compilation, no pinned exotic versions.
+numpy>=1.24
+scipy>=1.10
+pandas>=1.5
+matplotlib>=3.6

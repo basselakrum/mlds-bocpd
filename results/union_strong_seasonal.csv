@@ -1,0 +1,9 @@
+profile,budget,change,realized_fa,recall,delay
+strong_seasonal,2.0,level,1.2333333333333334,0.16666666666666666,6.0
+strong_seasonal,2.0,intermittency,1.2333333333333334,0.5666666666666667,12.0
+strong_seasonal,2.0,dispersion,1.2333333333333334,0.16666666666666666,12.0
+strong_seasonal,2.0,seasonal,1.2333333333333334,0.36666666666666664,6.0
+strong_seasonal,12.0,level,6.833333333333333,0.8,10.0
+strong_seasonal,12.0,intermittency,6.833333333333333,0.9666666666666667,6.0
+strong_seasonal,12.0,dispersion,6.833333333333333,0.6,10.0
+strong_seasonal,12.0,seasonal,6.833333333333333,0.9,6.0

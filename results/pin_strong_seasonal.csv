@@ -1,0 +1,10 @@
+profile,detector,pinned
+strong_seasonal,Gaussian,0.13343051506316816
+strong_seasonal,Poisson,0.49543245869776487
+strong_seasonal,NB,0.0
+strong_seasonal,SeasonalPoisson,0.043245869776482024
+strong_seasonal,SeasonalNB,0.0
+strong_seasonal,SeasonalNBraw,0.0
+strong_seasonal,Decomp,0.0
+strong_seasonal,SeasonalDecomp,0.0
+strong_seasonal,FullDecomp,0.0

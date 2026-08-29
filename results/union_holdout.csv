@@ -1,0 +1,9 @@
+regime,budget,split,th_snb,th_sdec,holdout_fa,holdout_se,within_budget
+near_poisson,2.0,half,0.65,0.4,1.9666666666666666,0.2886109774355374,True
+near_poisson,2.0,slack,0.6,0.35,2.3666666666666667,0.27682057298840634,False
+near_poisson,12.0,half,0.2,0.15,6.4,0.4044200236827494,True
+near_poisson,12.0,slack,0.15,0.1,8.566666666666666,0.4046489104652831,True
+strong_seasonal,2.0,half,0.97,0.5,2.1,0.2019350830781461,False
+strong_seasonal,2.0,slack,0.95,0.4,2.6666666666666665,0.27621784210346784,False
+strong_seasonal,12.0,half,0.45,0.15,8.633333333333333,0.5087748537927674,True
+strong_seasonal,12.0,slack,0.3,0.1,12.366666666666667,0.4818559797130105,False
